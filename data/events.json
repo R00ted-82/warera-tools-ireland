@@ -60643,5 +60643,367 @@
     "name": "Western Siberia",
     "cc": "nl",
     "occ": "ru"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6813b7089403bc4170a5d942",
+    "code": "pe-trujillo",
+    "name": "Trujillo",
+    "cc": "tt",
+    "occ": "pe"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "level_changed",
+    "rid": "6813b70c9403bc4170a5db07",
+    "code": "tm-balkan-region",
+    "name": "Balkan Region",
+    "cc": "lt",
+    "occ": "tm",
+    "from": 2,
+    "to": 3
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_ended",
+    "rid": "6813b7089403bc4170a5d8f1",
+    "code": "br-upper-amazon-basin",
+    "name": "Upper Amazon Basin",
+    "cc": "br",
+    "occ": "br"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6873d11494e6b3b7989a4c23",
+    "code": "cd-equateur",
+    "name": "\u00c9quateur",
+    "cc": "gq",
+    "occ": "cd"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "ownership_changed",
+    "rid": "6873d11494e6b3b7989a4c29",
+    "code": "cd-kivu",
+    "name": "Kivu",
+    "cc": "rw",
+    "occ": "cd",
+    "from": "zm",
+    "to": "rw"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_ended",
+    "rid": "6873d11494e6b3b7989a4c29",
+    "code": "cd-kivu",
+    "name": "Kivu",
+    "cc": "rw",
+    "occ": "cd"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6873d11794e6b3b7989a4ce3",
+    "code": "np-south-east",
+    "name": "Southeastern Nepal",
+    "cc": "in",
+    "occ": "np"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b70c9403bc4170a5dafb",
+    "code": "bz-north",
+    "name": "Northern Belize",
+    "cc": "cu",
+    "occ": "bz",
+    "from": 2
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6813b70c9403bc4170a5dafb",
+    "code": "bz-north",
+    "name": "Northern Belize",
+    "cc": "cu",
+    "occ": "bz"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6adf5d232e32f1b904a1bc71",
+    "code": "in-andhra-pradesh-and-telangana",
+    "name": "Andhra Pradesh and Telangana",
+    "cc": "id",
+    "occ": "in"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_ended",
+    "rid": "6813b70c9403bc4170a5db43",
+    "code": "sa-tabuk",
+    "name": "Tabuk",
+    "cc": "eg",
+    "occ": "sa"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3d36dbc90b780474a0",
+    "code": "iq-al-anbar",
+    "name": "Al Anbar",
+    "cc": "iq",
+    "occ": "iq",
+    "from": 3
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b7059403bc4170a5d750",
+    "code": "ro-ardeal",
+    "name": "Transylvania",
+    "cc": "ua",
+    "occ": "ro",
+    "from": 2
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "687eab418fc7f0dfa1d2b98e",
+    "code": "pt-azores",
+    "name": "Azores",
+    "cc": "ad",
+    "occ": "pt"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3f36dbc90b780475e3",
+    "code": "na-east",
+    "name": "Eastern Namibia",
+    "cc": "na",
+    "occ": "na",
+    "from": 2
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "resistance_full",
+    "rid": "6adf5d232e32f1b904a1bc83",
+    "code": "cl-rappa-nui",
+    "name": "Rapa Nui",
+    "cc": "nl",
+    "occ": "cl",
+    "val": 2296,
+    "max": 2296
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b70a9403bc4170a5da14",
+    "code": "ru-central-chernozem-region",
+    "name": "Central Chernozem Region",
+    "cc": "lt",
+    "occ": "ru",
+    "from": 3
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "683ddd3d36dbc90b7804746a",
+    "code": "bd-chittagong",
+    "name": "Chittagong",
+    "cc": "bd",
+    "occ": "bd"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "683ddd3f36dbc90b78047556",
+    "code": "so-bakool-and-hiraan",
+    "name": "Bakool and Hiraan",
+    "cc": "so",
+    "occ": "so"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b7099403bc4170a5d975",
+    "code": "ly-tripoli",
+    "name": "Tripoli",
+    "cc": "it",
+    "occ": "ly",
+    "from": 5
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "resistance_full",
+    "rid": "6813b7099403bc4170a5d975",
+    "code": "ly-tripoli",
+    "name": "Tripoli",
+    "cc": "it",
+    "occ": "ly",
+    "val": 6793,
+    "max": 6762
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b70a9403bc4170a5d9db",
+    "code": "in-yamuna",
+    "name": "Uttar Pradesh",
+    "cc": "in",
+    "occ": "in",
+    "from": 5
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "bunker_activating",
+    "rid": "6813b70a9403bc4170a5d9db",
+    "code": "in-yamuna",
+    "name": "Uttar Pradesh",
+    "cc": "in",
+    "occ": "in",
+    "active_at": "2026-12-20T03:59:59.999Z",
+    "level": 5
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_ended",
+    "rid": "683ddd3d36dbc90b78047497",
+    "code": "il-south",
+    "name": "Southern District",
+    "cc": "eg",
+    "occ": "il"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b70b9403bc4170a5daa7",
+    "code": "ht-center",
+    "name": "Haiti",
+    "cc": "ht",
+    "occ": "ht",
+    "from": 2
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "came_online",
+    "rid": "6873d11794e6b3b7989a4cbf",
+    "code": "gn-nz\u00e9r\u00e9kor\u00e9",
+    "name": "Nz\u00e9r\u00e9kor\u00e9",
+    "cc": "lr",
+    "occ": "gn",
+    "to": 3
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b70a9403bc4170a5da11",
+    "code": "ru-southern-russian-steppe",
+    "name": "Southern Russian Steppe",
+    "cc": "lt",
+    "occ": "ru",
+    "from": 3
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6813b7089403bc4170a5d8f7",
+    "code": "br-atlantic-amazon",
+    "name": "Atlantic Amazon",
+    "cc": "sr",
+    "occ": "br"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "ownership_changed",
+    "rid": "683ddd3f36dbc90b780475e9",
+    "code": "na-hardap",
+    "name": "Hardap",
+    "cc": "na",
+    "occ": "na",
+    "from": "za",
+    "to": "na"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b70c9403bc4170a5daf8",
+    "code": "bz-south",
+    "name": "Southern Belize",
+    "cc": "cu",
+    "occ": "bz",
+    "from": 2
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "ownership_changed",
+    "rid": "6813b7099403bc4170a5d978",
+    "code": "ly-fezzan",
+    "name": "Fezzan",
+    "cc": "it",
+    "occ": "ly",
+    "from": "ly",
+    "to": "it"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "ownership_changed",
+    "rid": "683ddd3d36dbc90b78047482",
+    "code": "et-somali",
+    "name": "Somali Region",
+    "cc": "et",
+    "occ": "et",
+    "from": "ye",
+    "to": "et"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3d36dbc90b78047482",
+    "code": "et-somali",
+    "name": "Somali Region",
+    "cc": "et",
+    "occ": "et",
+    "from": 2
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6813b7099403bc4170a5d97e",
+    "code": "ly-kufra",
+    "name": "Kufra",
+    "cc": "ly",
+    "occ": "ly"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "683ddd3d36dbc90b78047491",
+    "code": "ge-tbilisi",
+    "name": "Tbilisi",
+    "cc": "lt",
+    "occ": "ge"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "battle_started",
+    "rid": "6813b70a9403bc4170a5d9d5",
+    "code": "in-maharashtra",
+    "name": "Maharashtra",
+    "cc": "in",
+    "occ": "in"
+  },
+  {
+    "at": "2026-12-19T19:50:49.091007+00:00",
+    "type": "went_offline",
+    "rid": "6813b7089403bc4170a5d906",
+    "code": "br-brasilia",
+    "name": "Central Brazil",
+    "cc": "br",
+    "occ": "br",
+    "from": 3
   }
 ]

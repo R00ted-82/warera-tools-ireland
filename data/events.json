@@ -61897,5 +61897,644 @@
     "cc": "in",
     "occ": "in",
     "from": 4
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "6873d11894e6b3b7989a4d23",
+    "code": "zm-copperbelt",
+    "name": "Copperbelt",
+    "cc": "zm",
+    "occ": "zm",
+    "to": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "6873d11694e6b3b7989a4c98",
+    "code": "cm-south-cameroon",
+    "name": "Southern Cameroon",
+    "cc": "cm",
+    "occ": "cm",
+    "from": 3
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "6813b70c9403bc4170a5dae9",
+    "code": "sv-west",
+    "name": "Western El Salvador",
+    "cc": "cu",
+    "occ": "sv",
+    "from": "sv",
+    "to": "cu"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "6813b70c9403bc4170a5dae9",
+    "code": "sv-west",
+    "name": "Western El Salvador",
+    "cc": "cu",
+    "occ": "sv",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6813b70c9403bc4170a5dae9",
+    "code": "sv-west",
+    "name": "Western El Salvador",
+    "cc": "cu",
+    "occ": "sv"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3d36dbc90b7804749a",
+    "code": "il-north",
+    "name": "Northern District",
+    "cc": "lb",
+    "occ": "il",
+    "from": 3
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "696a81f5882256e1db11821a",
+    "code": "ru-tver-and-smolensk",
+    "name": "Tver & Smolensk",
+    "cc": "lv",
+    "occ": "ru",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "696a81f5882256e1db118208",
+    "code": "ro-muntenia",
+    "name": "Muntenia",
+    "cc": "ro",
+    "occ": "ro",
+    "from": "ua",
+    "to": "ro"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "696a81f5882256e1db118208",
+    "code": "ro-muntenia",
+    "name": "Muntenia",
+    "cc": "ro",
+    "occ": "ro"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "6813b70a9403bc4170a5da02",
+    "code": "ua-odesa",
+    "name": "Odesa",
+    "cc": "ro",
+    "occ": "ua",
+    "from": "md",
+    "to": "ro"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "6813b70a9403bc4170a5da02",
+    "code": "ua-odesa",
+    "name": "Odesa",
+    "cc": "ro",
+    "occ": "ua",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6813b70a9403bc4170a5da02",
+    "code": "ua-odesa",
+    "name": "Odesa",
+    "cc": "ro",
+    "occ": "ua"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "6813b70a9403bc4170a5da29",
+    "code": "ru-karelia",
+    "name": "Karelia",
+    "cc": "fi",
+    "occ": "ru",
+    "to": 4
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3f36dbc90b780475cb",
+    "code": "lk-eastern",
+    "name": "Eastern Sri Lanka",
+    "cc": "lk",
+    "occ": "lk",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "687eab418fc7f0dfa1d2b988",
+    "code": "bh-bahrain",
+    "name": "Bahrain",
+    "cc": "bh",
+    "occ": "bh",
+    "to": 4
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "level_changed",
+    "rid": "6813b7099403bc4170a5d95d",
+    "code": "ma-souss-massa",
+    "name": "Souss-Massa",
+    "cc": "ma",
+    "occ": "ma",
+    "from": 4,
+    "to": 5
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "683ddd3f36dbc90b78047592",
+    "code": "ye-aden",
+    "name": "Aden",
+    "cc": "ye",
+    "occ": "ye",
+    "to": 5
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_started",
+    "rid": "683ddd3e36dbc90b780474af",
+    "code": "jo-al-karak",
+    "name": "Al Karak",
+    "cc": "eg",
+    "occ": "jo"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "resistance_full",
+    "rid": "683ddd3e36dbc90b780474af",
+    "code": "jo-al-karak",
+    "name": "Al Karak",
+    "cc": "eg",
+    "occ": "jo",
+    "val": 419,
+    "max": 419
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "696a81f5882256e1db11821e",
+    "code": "ru-arctic-ural-northlands",
+    "name": "Arctic Ural Northlands",
+    "cc": "lt",
+    "occ": "ru",
+    "from": "ru",
+    "to": "lt"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "696a81f5882256e1db11821e",
+    "code": "ru-arctic-ural-northlands",
+    "name": "Arctic Ural Northlands",
+    "cc": "lt",
+    "occ": "ru"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_started",
+    "rid": "6813b70c9403bc4170a5daec",
+    "code": "hn-east",
+    "name": "Eastern Honduras",
+    "cc": "hn",
+    "occ": "hn"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_started",
+    "rid": "6813b7049403bc4170a5d6f0",
+    "code": "es-castile-leon",
+    "name": "Castile & Le\u00f3n",
+    "cc": "ad",
+    "occ": "es"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3d36dbc90b7804747f",
+    "code": "et-oromia",
+    "name": "Oromia",
+    "cc": "so",
+    "occ": "et",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "6873d11494e6b3b7989a4be7",
+    "code": "gh-northern-region",
+    "name": "Northern Ghana",
+    "cc": "gh",
+    "occ": "gh",
+    "from": 4
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6873d11494e6b3b7989a4be7",
+    "code": "gh-northern-region",
+    "name": "Northern Ghana",
+    "cc": "gh",
+    "occ": "gh"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "696a81f5882256e1db11821c",
+    "code": "ru-neva-highlands",
+    "name": "Neva Highlands",
+    "cc": "lv",
+    "occ": "ru",
+    "from": 4
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_started",
+    "rid": "683ddd3e36dbc90b780474a3",
+    "code": "iq-al-janubiya",
+    "name": "Southern Iraq",
+    "cc": "kw",
+    "occ": "iq"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "resistance_full",
+    "rid": "6813b70b9403bc4170a5dab6",
+    "code": "tt-center",
+    "name": "Trinidad & Tobago",
+    "cc": "ve",
+    "occ": "tt",
+    "val": 5387,
+    "max": 5387
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "6873d11694e6b3b7989a4cb0",
+    "code": "ga-ogooue",
+    "name": "Ogoou\u00e9",
+    "cc": "cg",
+    "occ": "ga",
+    "from": "ga",
+    "to": "cg"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6873d11694e6b3b7989a4cb0",
+    "code": "ga-ogooue",
+    "name": "Ogoou\u00e9",
+    "cc": "cg",
+    "occ": "ga"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_started",
+    "rid": "6873d11894e6b3b7989a4d26",
+    "code": "zm-luapula",
+    "name": "Luapula",
+    "cc": "zm",
+    "occ": "zm"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "6813b70c9403bc4170a5daef",
+    "code": "hn-west",
+    "name": "Western Honduras",
+    "cc": "cu",
+    "occ": "hn",
+    "from": "hn",
+    "to": "cu"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "6813b70c9403bc4170a5daef",
+    "code": "hn-west",
+    "name": "Western Honduras",
+    "cc": "cu",
+    "occ": "hn",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6813b70c9403bc4170a5daef",
+    "code": "hn-west",
+    "name": "Western Honduras",
+    "cc": "cu",
+    "occ": "hn"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "resistance_full",
+    "rid": "6813b7099403bc4170a5d975",
+    "code": "ly-tripoli",
+    "name": "Tripoli",
+    "cc": "it",
+    "occ": "ly",
+    "val": 7408,
+    "max": 7408
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "683ddd3f36dbc90b7804755f",
+    "code": "so-north-west",
+    "name": "Somaliland",
+    "cc": "dj",
+    "occ": "so",
+    "from": "ye",
+    "to": "dj"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "683ddd3f36dbc90b7804755f",
+    "code": "so-north-west",
+    "name": "Somaliland",
+    "cc": "dj",
+    "occ": "so"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3d36dbc90b7804749d",
+    "code": "il-jerusalem",
+    "name": "Jerusalem",
+    "cc": "il",
+    "occ": "il",
+    "from": 4
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "683ddd3f36dbc90b780475a1",
+    "code": "ye-socotra",
+    "name": "Socotra",
+    "cc": "ye",
+    "occ": "ye",
+    "to": 4
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "683ddd3d36dbc90b7804748b",
+    "code": "ge-guria-and-ajaria",
+    "name": "Guria and Ajaria",
+    "cc": "tr",
+    "occ": "ge",
+    "from": "ge",
+    "to": "tr"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "683ddd3d36dbc90b7804748b",
+    "code": "ge-guria-and-ajaria",
+    "name": "Guria and Ajaria",
+    "cc": "tr",
+    "occ": "ge"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "683ddd3d36dbc90b7804746d",
+    "code": "bd-dhaka",
+    "name": "Dhaka",
+    "cc": "in",
+    "occ": "bd",
+    "from": "bd",
+    "to": "in"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "683ddd3d36dbc90b7804746d",
+    "code": "bd-dhaka",
+    "name": "Dhaka",
+    "cc": "in",
+    "occ": "bd",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "683ddd3d36dbc90b7804746d",
+    "code": "bd-dhaka",
+    "name": "Dhaka",
+    "cc": "in",
+    "occ": "bd"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "6873d11594e6b3b7989a4c65",
+    "code": "bf-center",
+    "name": "Central Burkina Faso",
+    "cc": "bf",
+    "occ": "bf",
+    "to": 3
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "6813b7099403bc4170a5d9ba",
+    "code": "ec-coast",
+    "name": "Ecuadorian Coast",
+    "cc": "ec",
+    "occ": "ec",
+    "to": 1
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "687eab418fc7f0dfa1d2b985",
+    "code": "ad-andorra",
+    "name": "Andorra",
+    "cc": "ad",
+    "occ": "ad",
+    "from": 5
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "687eab418fc7f0dfa1d2b985",
+    "code": "ad-andorra",
+    "name": "Andorra",
+    "cc": "ad",
+    "occ": "ad"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "level_changed",
+    "rid": "683ddd3f36dbc90b7804755c",
+    "code": "so-mudug-and-nugaal",
+    "name": "Mudug and Nugaal",
+    "cc": "so",
+    "occ": "so",
+    "from": 2,
+    "to": 3
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "6813b70d9403bc4170a5dbaf",
+    "code": "qa-qatar",
+    "name": "Qatar",
+    "cc": "bh",
+    "occ": "qa",
+    "to": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "6813b7049403bc4170a5d6ed",
+    "code": "es-catalonia-aragon",
+    "name": "Catalonia",
+    "cc": "es",
+    "occ": "es",
+    "from": "ad",
+    "to": "es"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6813b7049403bc4170a5d6ed",
+    "code": "es-catalonia-aragon",
+    "name": "Catalonia",
+    "cc": "es",
+    "occ": "es"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "6813b70c9403bc4170a5db52",
+    "code": "sa-makkah",
+    "name": "Makkah",
+    "cc": "sa",
+    "occ": "sa",
+    "from": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "683ddd3e36dbc90b78047531",
+    "code": "ng-kano",
+    "name": "Kano",
+    "cc": "ng",
+    "occ": "ng",
+    "to": 1
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "resistance_full",
+    "rid": "6813b70c9403bc4170a5db4c",
+    "code": "sa-al-quassim",
+    "name": "Al Quassim",
+    "cc": "eg",
+    "occ": "sa",
+    "val": 944,
+    "max": 944
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "6813b7049403bc4170a5d6f6",
+    "code": "es-galicia",
+    "name": "Galicia",
+    "cc": "pt",
+    "occ": "es",
+    "from": "ad",
+    "to": "pt"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6813b7049403bc4170a5d6f6",
+    "code": "es-galicia",
+    "name": "Galicia",
+    "cc": "pt",
+    "occ": "es"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "ownership_changed",
+    "rid": "6813b70d9403bc4170a5dba6",
+    "code": "pk-khyber-pakhtunkhwa",
+    "name": "Khyber Pakhtunkhwa",
+    "cc": "in",
+    "occ": "pk",
+    "from": "pk",
+    "to": "in"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_ended",
+    "rid": "6813b70d9403bc4170a5dba6",
+    "code": "pk-khyber-pakhtunkhwa",
+    "name": "Khyber Pakhtunkhwa",
+    "cc": "in",
+    "occ": "pk"
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "came_online",
+    "rid": "6873d11894e6b3b7989a4d2f",
+    "code": "zm-west",
+    "name": "Western Zambia",
+    "cc": "zm",
+    "occ": "zm",
+    "to": 2
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "went_offline",
+    "rid": "6813b70c9403bc4170a5db1f",
+    "code": "kg-bishkek",
+    "name": "Bishkek",
+    "cc": "kg",
+    "occ": "kg",
+    "from": 3
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "resistance_full",
+    "rid": "6813b70c9403bc4170a5db4f",
+    "code": "sa-ha-il",
+    "name": "Ha'il",
+    "cc": "eg",
+    "occ": "sa",
+    "val": 944,
+    "max": 944
+  },
+  {
+    "at": "2026-12-25T00:16:54.417324+00:00",
+    "type": "battle_started",
+    "rid": "6813b70a9403bc4170a5da38",
+    "code": "ke-north-east",
+    "name": "North Eastern Kenya",
+    "cc": "ke",
+    "occ": "ke"
   }
 ]
